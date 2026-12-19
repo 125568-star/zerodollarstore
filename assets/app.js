@@ -1,8 +1,8 @@
 import { createClient } from 'https://esm.sh/@supabase/supabase-js@2.118.0';
 
 // This is the public Supabase publishable key (safe in a browser). Never put a service-role key here.
-const SUPABASE_URL = 'https://fudujpxplvlrcwtdcaas.supabase.co';
-const SUPABASE_PUBLIC_KEY = 'sb_publishable_cDLWnKhbvN-hPrwhbgBXcQ_dTgQApP0';
+const SUPABASE_URL = 'https://pulbcpjwxliwnmkiyfhe.supabase.co';
+const SUPABASE_PUBLIC_KEY = 'sb_publishable_ljmRZCY1QvS4G64eDgTuUQ_GfWXky0x';
 const db = createClient(SUPABASE_URL, SUPABASE_PUBLIC_KEY, {auth:{persistSession:true,autoRefreshToken:true,detectSessionInUrl:true}});
 const BUCKET = 'zds-listing-images';
 const q = (id) => document.getElementById(id);
